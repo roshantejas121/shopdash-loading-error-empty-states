@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="880" viewBox="0 0 1440 880" role="img" aria-labelledby="title desc">
+  <title id="title">Orders state sketch</title>
+  <desc id="desc">A rough ShopDash sketch for loading, error, and empty orders states.</desc>
+  <rect width="1440" height="880" fill="#f7f4ec"/>
+  <text x="80" y="78" fill="#1f2722" font-family="Georgia, serif" font-size="42" font-weight="700">ShopDash / Orders / state sketch</text>
+  <text x="80" y="118" fill="#5f6a62" font-family="Arial, sans-serif" font-size="18" letter-spacing="2">BEFORE COMPONENT IMPLEMENTATION</text>
+  <g transform="translate(80 180)">
+    <rect width="390" height="590" rx="8" fill="#fffdf7" stroke="#dcd7ca" stroke-width="2"/>
+    <rect width="8" height="76" fill="#2656d8"/>
+    <text x="32" y="50" fill="#1f2722" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="2">LOADING</text>
+    <text x="32" y="100" fill="#1f2722" font-family="Georgia, serif" font-size="30" font-weight="700">Orders are arriving</text>
+    <text x="32" y="134" fill="#5f6a62" font-family="Arial, sans-serif" font-size="16">Four ledger-row skeletons preserve layout.</text>
+    <g transform="translate(32 180)" fill="#e7e1d4">
+      <rect width="326" height="70" rx="6"/><rect y="90" width="326" height="70" rx="6"/><rect y="180" width="326" height="70" rx="6"/><rect y="270" width="326" height="70" rx="6"/>
+    </g>
+    <g transform="translate(52 202)" fill="#cfc7b7"><rect width="130" height="12" rx="6"/><rect x="230" width="72" height="12" rx="6"/><rect y="22" width="92" height="9" rx="5"/></g>
+    <g transform="translate(52 292)" fill="#cfc7b7"><rect width="150" height="12" rx="6"/><rect x="230" width="72" height="12" rx="6"/><rect y="22" width="92" height="9" rx="5"/></g>
+    <g transform="translate(52 382)" fill="#cfc7b7"><rect width="120" height="12" rx="6"/><rect x="230" width="72" height="12" rx="6"/><rect y="22" width="92" height="9" rx="5"/></g>
+    <g transform="translate(52 472)" fill="#cfc7b7"><rect width="140" height="12" rx="6"/><rect x="230" width="72" height="12" rx="6"/><rect y="22" width="92" height="9" rx="5"/></g>
+  </g>
+  <g transform="translate(525 180)">
+    <rect width="390" height="590" rx="8" fill="#fffdf7" stroke="#dcd7ca" stroke-width="2"/>
+    <rect width="8" height="76" fill="#b44736"/>
+    <text x="32" y="50" fill="#1f2722" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="2">ERROR</text>
+    <circle cx="195" cy="226" r="54" fill="#f7e2dd"/><path d="M195 190v42m0 18v2" stroke="#b44736" stroke-width="10" stroke-linecap="round"/>
+    <text x="32" y="340" fill="#1f2722" text-anchor="start" font-family="Georgia, serif" font-size="30" font-weight="700">Orders could not load</text>
+    <text x="32" y="378" fill="#5f6a62" font-family="Arial, sans-serif" font-size="16">Check your connection, then ask the ledger</text>
+    <text x="32" y="402" fill="#5f6a62" font-family="Arial, sans-serif" font-size="16">to reload.</text>
+    <rect x="32" y="448" width="156" height="54" rx="5" fill="#2656d8"/>
+    <text x="110" y="482" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Try again</text>
+  </g>
+  <g transform="translate(970 180)">
+    <rect width="390" height="590" rx="8" fill="#fffdf7" stroke="#dcd7ca" stroke-width="2"/>
+    <rect width="8" height="76" fill="#f4c95d"/>
+    <text x="32" y="50" fill="#1f2722" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="2">EMPTY</text>
+    <path d="M145 204h100l-10 128h-80z" fill="#2656d8"/><path d="M165 204c0-38 60-38 60 0" fill="none" stroke="#2656d8" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="280" cy="220" r="22" fill="#f4c95d"/><path d="M280 184v-18m0 108v-18m-36-36h-18m108 0h-18m-62-26-13-13m78 78-13-13m0-52 13-13m-78 78 13-13" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+    <text x="32" y="390" fill="#1f2722" font-family="Georgia, serif" font-size="30" font-weight="700">No orders yet</text>
+    <text x="32" y="428" fill="#5f6a62" font-family="Arial, sans-serif" font-size="16">Your first customer order will appear here.</text>
+    <rect x="32" y="474" width="176" height="54" rx="5" fill="#2656d8"/>
+    <text x="120" y="508" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Browse products</text>
+  </g>
+</svg>
