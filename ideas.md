@@ -68,3 +68,9 @@ The wordmark pairs a high-contrast “Shop” with precise sans-serif “Dash.�
 ### Signature Brand Color
 
 **Ledger Cobalt — `#2656D8`**. It is the decisive accent for active navigation, primary actions, and the identifying vertical rule.
+
+## Style Decisions
+
+- Photography remains a merchant-ledger still life: receipts, parcels, tags, order materials, cobalt paper, and sunburst details—not generic storefront lifestyle imagery.
+- The sunburst receipt mark recurs quietly at headings, state moments, and operational evidence labels so ShopDash retains an ownable visual memory beyond the logo.
+- The right-side state control reads as a native **Ledger Control** instrument with operational language rather than an assignment or demo scaffold.
